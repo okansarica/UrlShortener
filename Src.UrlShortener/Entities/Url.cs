@@ -11,7 +11,7 @@ public class Url
     
 	public string CustomerId { get; set; } = null!;
     
-	public string DefaultUrl { get; set; } = null!;
+	public string? DefaultUrl { get; set; }
 	public string? AndroidUrl { get; set; }
 	public string? IosUrl { get; set; }
     
